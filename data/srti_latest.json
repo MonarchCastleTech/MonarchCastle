@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-11-28T10:10:18.470517+00:00",
-  "content_latest_at": "2026-11-27T22:16:00+00:00",
+  "fetched_at": "2026-11-28T18:49:02.744000+00:00",
+  "content_latest_at": "2026-11-28T15:53:18+00:00",
   "window_hours": 72,
-  "score": 4.6,
+  "score": 3.5,
   "risk_level": "LOW",
   "components": {
-    "conflict_intensity": 6.5,
+    "conflict_intensity": 4.9,
     "civilian_risk": 0.0
   },
   "weights": {
@@ -15,7 +15,7 @@
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 102,
+  "items_evaluated": 104,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 100,
-      "eligible_items": 100,
+      "items": 102,
+      "eligible_items": 102,
       "regions": [
         "burkina_faso"
       ]
@@ -82,7 +82,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
       "items": 32,
-      "eligible_items": 10,
+      "eligible_items": 9,
       "regions": []
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "ok",
       "items": 30,
-      "eligible_items": 2,
+      "eligible_items": 1,
       "regions": []
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://www.france24.com/en/africa/rss",
       "status": "ok",
       "items": 30,
-      "eligible_items": 10,
+      "eligible_items": 11,
       "regions": []
     },
     {
@@ -146,7 +146,7 @@
       "link": "https://lefaso.net/spip.php?article151090",
       "source": "LeFaso",
       "published_at": "2026-11-26T21:10:00+00:00",
-      "score": 0.54,
+      "score": 0.41,
       "tags": [
         "conflict_intensity"
       ],
@@ -167,7 +167,7 @@
       "mali",
       "niger"
     ],
-    "dated_items": 124,
+    "dated_items": 125,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
