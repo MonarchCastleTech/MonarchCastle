@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-11-29T08:36:21.702361+00:00",
-  "content_latest_at": "2026-11-27T12:08:54+00:00",
+  "fetched_at": "2026-11-29T17:39:29.498925+00:00",
+  "content_latest_at": "2026-11-29T17:16:14+00:00",
   "window_hours": 72,
-  "score": 0.0,
+  "score": 3.4,
   "risk_level": "LOW",
   "components": {
-    "conflict_intensity": 0.0,
+    "conflict_intensity": 4.7,
     "civilian_risk": 0.0
   },
   "weights": {
     "conflict_intensity": 0.7143,
     "civilian_risk": 0.2857
   },
-  "items_count": 0,
-  "items_evaluated": 2,
+  "items_count": 1,
+  "items_evaluated": 86,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -50,8 +50,8 @@
     {
       "name": "MaliWeb",
       "url": "https://www.maliweb.net/feed",
-      "status": "unreachable",
-      "items": 0,
+      "status": "ok",
+      "items": 12,
       "eligible_items": 0,
       "regions": [
         "mali"
@@ -60,9 +60,9 @@
     {
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
-      "status": "empty",
-      "items": 0,
-      "eligible_items": 0,
+      "status": "ok",
+      "items": 84,
+      "eligible_items": 84,
       "regions": [
         "burkina_faso"
       ]
@@ -90,7 +90,7 @@
       "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "ok",
       "items": 30,
-      "eligible_items": 1,
+      "eligible_items": 0,
       "regions": []
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://www.france24.com/en/africa/rss",
       "status": "ok",
       "items": 30,
-      "eligible_items": 9,
+      "eligible_items": 5,
       "regions": []
     },
     {
@@ -140,17 +140,34 @@
       ]
     }
   ],
-  "top_headlines": [],
+  "top_headlines": [
+    {
+      "title": "L'Ukraine et l'attisation du conflit au Mali : la communaut\u00e9 internationale somnole, fermant les yeux. Jusqu'\u00e0 quand ?",
+      "link": "https://lefaso.net/spip.php?article151090",
+      "source": "LeFaso",
+      "published_at": "2026-11-26T21:10:00+00:00",
+      "score": 0.39,
+      "tags": [
+        "conflict_intensity"
+      ],
+      "regions": [
+        "burkina_faso",
+        "mali",
+        "sahel"
+      ]
+    }
+  ],
   "quality_gate": {
     "passed": true,
     "reasons": [],
-    "reachable_sources": 11,
+    "reachable_sources": 13,
     "total_sources": 13,
     "covered_regions": [
+      "burkina_faso",
       "mali",
       "niger"
     ],
-    "dated_items": 21,
+    "dated_items": 100,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
