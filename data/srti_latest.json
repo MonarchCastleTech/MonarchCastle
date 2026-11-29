@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-11-28T18:49:02.744000+00:00",
-  "content_latest_at": "2026-11-28T15:53:18+00:00",
+  "fetched_at": "2026-11-29T00:25:41.606209+00:00",
+  "content_latest_at": "2026-11-28T20:25:00+00:00",
   "window_hours": 72,
-  "score": 3.5,
+  "score": 3.4,
   "risk_level": "LOW",
   "components": {
-    "conflict_intensity": 4.9,
+    "conflict_intensity": 4.7,
     "civilian_risk": 0.0
   },
   "weights": {
@@ -15,7 +15,7 @@
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 104,
+  "items_evaluated": 85,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 102,
-      "eligible_items": 102,
+      "items": 83,
+      "eligible_items": 83,
       "regions": [
         "burkina_faso"
       ]
@@ -106,7 +106,7 @@
       "url": "https://www.france24.com/en/africa/rss",
       "status": "ok",
       "items": 30,
-      "eligible_items": 11,
+      "eligible_items": 10,
       "regions": []
     },
     {
@@ -146,7 +146,7 @@
       "link": "https://lefaso.net/spip.php?article151090",
       "source": "LeFaso",
       "published_at": "2026-11-26T21:10:00+00:00",
-      "score": 0.41,
+      "score": 0.39,
       "tags": [
         "conflict_intensity"
       ],
@@ -167,7 +167,7 @@
       "mali",
       "niger"
     ],
-    "dated_items": 125,
+    "dated_items": 105,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
