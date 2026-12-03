@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-02T08:45:11.981625+00:00",
-  "content_latest_at": "2026-12-01T22:52:00+00:00",
+  "fetched_at": "2026-12-03T11:17:12.677431+00:00",
+  "content_latest_at": "2026-12-03T10:57:00+00:00",
   "window_hours": 72,
-  "score": 2.6,
+  "score": 1.8,
   "risk_level": "LOW",
   "components": {
     "conflict_intensity": 0.0,
-    "civilian_risk": 9.0
+    "civilian_risk": 6.2
   },
   "weights": {
     "conflict_intensity": 0.7143,
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 68,
+  "items_evaluated": 83,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 68,
-      "eligible_items": 65,
+      "items": 80,
+      "eligible_items": 80,
       "regions": [
         "burkina_faso"
       ]
@@ -81,8 +81,8 @@
       "name": "BBC Africa",
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
-      "items": 33,
-      "eligible_items": 12,
+      "items": 31,
+      "eligible_items": 11,
       "regions": []
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "ok",
       "items": 30,
-      "eligible_items": 0,
+      "eligible_items": 2,
       "regions": []
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://www.france24.com/en/africa/rss",
       "status": "ok",
       "items": 30,
-      "eligible_items": 3,
+      "eligible_items": 4,
       "regions": []
     },
     {
@@ -146,7 +146,7 @@
       "link": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
       "source": "France 24 - Africa",
       "published_at": "2026-11-30T21:25:48+00:00",
-      "score": 0.64,
+      "score": 0.44,
       "tags": [
         "civilian_risk"
       ],
@@ -164,7 +164,7 @@
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 81,
+    "dated_items": 98,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
