@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-10T06:44:05.361753+00:00",
-  "content_latest_at": "2026-12-10T04:26:58+00:00",
+  "fetched_at": "2026-12-10T23:57:29.075563+00:00",
+  "content_latest_at": "2026-12-10T23:00:00+00:00",
   "window_hours": 72,
   "score": 1.5,
   "risk_level": "LOW",
@@ -15,13 +15,13 @@
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 91,
+  "items_evaluated": 89,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
       "url": "https://reliefweb.int/rss?search=country%3AMali",
-      "status": "ok",
-      "items": 12,
+      "status": "unreachable",
+      "items": 0,
       "eligible_items": 0,
       "regions": [
         "mali"
@@ -30,8 +30,8 @@
     {
       "name": "ReliefWeb - Niger",
       "url": "https://reliefweb.int/rss?search=country%3ANiger",
-      "status": "ok",
-      "items": 12,
+      "status": "unreachable",
+      "items": 0,
       "eligible_items": 0,
       "regions": [
         "niger"
@@ -40,8 +40,8 @@
     {
       "name": "ReliefWeb - Burkina Faso",
       "url": "https://reliefweb.int/rss?search=country%3ABurkina%20Faso",
-      "status": "ok",
-      "items": 12,
+      "status": "unreachable",
+      "items": 0,
       "eligible_items": 0,
       "regions": [
         "burkina_faso"
@@ -81,7 +81,7 @@
       "name": "BBC Africa",
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
-      "items": 40,
+      "items": 43,
       "eligible_items": 16,
       "regions": []
     },
@@ -90,7 +90,7 @@
       "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "ok",
       "items": 30,
-      "eligible_items": 6,
+      "eligible_items": 7,
       "regions": []
     },
     {
@@ -98,7 +98,7 @@
       "url": "https://www.crisisgroup.org/rss.xml",
       "status": "ok",
       "items": 10,
-      "eligible_items": 1,
+      "eligible_items": 0,
       "regions": []
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://www.france24.com/en/africa/rss",
       "status": "ok",
       "items": 30,
-      "eligible_items": 3,
+      "eligible_items": 6,
       "regions": []
     },
     {
@@ -134,7 +134,7 @@
       "url": "https://allafrica.com/tools/headlines/rdf/burkinafaso/headlines.rdf",
       "status": "ok",
       "items": 7,
-      "eligible_items": 4,
+      "eligible_items": 2,
       "regions": [
         "burkina_faso"
       ]
@@ -158,14 +158,14 @@
   "quality_gate": {
     "passed": true,
     "reasons": [],
-    "reachable_sources": 13,
+    "reachable_sources": 10,
     "total_sources": 13,
     "covered_regions": [
       "burkina_faso",
       "mali",
       "niger"
     ],
-    "dated_items": 116,
+    "dated_items": 117,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
