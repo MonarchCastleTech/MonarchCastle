@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-08-02T15:10:38.930929+00:00",
-    "score": 36.9,
-    "risk_level": "GUARDED",
-    "components": {
-      "conflict_intensity": 47.4,
-      "civilian_risk": 65.8
-    },
-    "items": 7
-  },
-  {
     "timestamp": "2026-08-02T17:09:56.806972+00:00",
     "score": 28.8,
     "risk_level": "GUARDED",
@@ -7479,5 +7469,16 @@
       "civilian_risk": 5.3
     },
     "items": 1
+  },
+  {
+    "timestamp": "2026-12-11T14:51:41.034256+00:00",
+    "methodology_version": "2.0",
+    "score": 0.0,
+    "risk_level": "LOW",
+    "components": {
+      "conflict_intensity": 0.0,
+      "civilian_risk": 0.0
+    },
+    "items": 0
   }
 ]
