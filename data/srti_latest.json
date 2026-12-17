@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-17T00:51:51.394779+00:00",
-  "content_latest_at": "2026-12-16T22:40:00+00:00",
+  "fetched_at": "2026-12-17T07:03:49.268228+00:00",
+  "content_latest_at": "2026-12-17T04:45:44+00:00",
   "window_hours": 72,
   "score": 0.0,
   "risk_level": "LOW",
@@ -15,7 +15,7 @@
     "civilian_risk": 0.2857
   },
   "items_count": 0,
-  "items_evaluated": 83,
+  "items_evaluated": 84,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -30,8 +30,8 @@
     {
       "name": "ReliefWeb - Niger",
       "url": "https://reliefweb.int/rss?search=country%3ANiger",
-      "status": "unreachable",
-      "items": 0,
+      "status": "ok",
+      "items": 12,
       "eligible_items": 0,
       "regions": [
         "niger"
@@ -70,8 +70,8 @@
     {
       "name": "ActuNiger",
       "url": "https://www.actuniger.com/feed/",
-      "status": "ok",
-      "items": 2,
+      "status": "unreachable",
+      "items": 0,
       "eligible_items": 0,
       "regions": [
         "niger"
@@ -81,7 +81,7 @@
       "name": "BBC Africa",
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
-      "items": 31,
+      "items": 30,
       "eligible_items": 11,
       "regions": []
     },
@@ -123,8 +123,8 @@
       "name": "AllAfrica - Niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
       "status": "ok",
-      "items": 6,
-      "eligible_items": 2,
+      "items": 7,
+      "eligible_items": 3,
       "regions": [
         "niger"
       ]
@@ -150,7 +150,7 @@
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 100,
+    "dated_items": 101,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
