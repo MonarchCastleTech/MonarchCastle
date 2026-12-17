@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-17T07:03:49.268228+00:00",
-  "content_latest_at": "2026-12-17T04:45:44+00:00",
+  "fetched_at": "2026-12-17T14:13:18.173420+00:00",
+  "content_latest_at": "2026-12-17T13:25:30+00:00",
   "window_hours": 72,
   "score": 0.0,
   "risk_level": "LOW",
@@ -15,7 +15,7 @@
     "civilian_risk": 0.2857
   },
   "items_count": 0,
-  "items_evaluated": 84,
+  "items_evaluated": 89,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 80,
-      "eligible_items": 80,
+      "items": 85,
+      "eligible_items": 85,
       "regions": [
         "burkina_faso"
       ]
@@ -70,8 +70,8 @@
     {
       "name": "ActuNiger",
       "url": "https://www.actuniger.com/feed/",
-      "status": "unreachable",
-      "items": 0,
+      "status": "ok",
+      "items": 2,
       "eligible_items": 0,
       "regions": [
         "niger"
@@ -82,7 +82,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
       "items": 30,
-      "eligible_items": 11,
+      "eligible_items": 12,
       "regions": []
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "ok",
       "items": 30,
-      "eligible_items": 2,
+      "eligible_items": 0,
       "regions": []
     },
     {
@@ -144,13 +144,13 @@
   "quality_gate": {
     "passed": true,
     "reasons": [],
-    "reachable_sources": 12,
+    "reachable_sources": 13,
     "total_sources": 13,
     "covered_regions": [
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 101,
+    "dated_items": 105,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
