@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-18T05:01:04.287928+00:00",
-  "content_latest_at": "2026-12-17T23:50:15+00:00",
+  "fetched_at": "2026-12-18T11:08:27.095240+00:00",
+  "content_latest_at": "2026-12-18T10:01:03+00:00",
   "window_hours": 72,
-  "score": 8.7,
+  "score": 7.9,
   "risk_level": "LOW",
   "components": {
-    "conflict_intensity": 12.2,
+    "conflict_intensity": 11.1,
     "civilian_risk": 0.0
   },
   "weights": {
@@ -15,7 +15,7 @@
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 99,
+  "items_evaluated": 97,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 94,
-      "eligible_items": 94,
+      "items": 93,
+      "eligible_items": 93,
       "regions": [
         "burkina_faso"
       ]
@@ -81,8 +81,8 @@
       "name": "BBC Africa",
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
-      "items": 31,
-      "eligible_items": 11,
+      "items": 28,
+      "eligible_items": 9,
       "regions": []
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml",
       "status": "ok",
       "items": 30,
-      "eligible_items": 0,
+      "eligible_items": 1,
       "regions": []
     },
     {
@@ -124,7 +124,7 @@
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
       "status": "ok",
       "items": 8,
-      "eligible_items": 4,
+      "eligible_items": 3,
       "regions": [
         "niger"
       ]
@@ -146,7 +146,7 @@
       "link": "https://lefaso.net/Burkina-Une-production-cerealiere-de-pres-de-6-millions-de-tonnes-enregistree",
       "source": "LeFaso",
       "published_at": "2026-12-17T22:37:00+00:00",
-      "score": 1.02,
+      "score": 0.93,
       "tags": [
         "conflict_intensity"
       ],
@@ -164,7 +164,7 @@
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 112,
+    "dated_items": 109,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
