@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-17T23:30:47.700464+00:00",
-  "content_latest_at": "2026-12-17T22:46:00+00:00",
+  "fetched_at": "2026-12-18T05:01:04.287928+00:00",
+  "content_latest_at": "2026-12-17T23:50:15+00:00",
   "window_hours": 72,
-  "score": 9.5,
+  "score": 8.7,
   "risk_level": "LOW",
   "components": {
-    "conflict_intensity": 13.3,
+    "conflict_intensity": 12.2,
     "civilian_risk": 0.0
   },
   "weights": {
@@ -15,13 +15,13 @@
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 97,
+  "items_evaluated": 99,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
       "url": "https://reliefweb.int/rss?search=country%3AMali",
-      "status": "unreachable",
-      "items": 0,
+      "status": "ok",
+      "items": 12,
       "eligible_items": 0,
       "regions": [
         "mali"
@@ -30,8 +30,8 @@
     {
       "name": "ReliefWeb - Niger",
       "url": "https://reliefweb.int/rss?search=country%3ANiger",
-      "status": "unreachable",
-      "items": 0,
+      "status": "ok",
+      "items": 12,
       "eligible_items": 0,
       "regions": [
         "niger"
@@ -40,8 +40,8 @@
     {
       "name": "ReliefWeb - Burkina Faso",
       "url": "https://reliefweb.int/rss?search=country%3ABurkina%20Faso",
-      "status": "unreachable",
-      "items": 0,
+      "status": "ok",
+      "items": 12,
       "eligible_items": 0,
       "regions": [
         "burkina_faso"
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 93,
-      "eligible_items": 93,
+      "items": 94,
+      "eligible_items": 94,
       "regions": [
         "burkina_faso"
       ]
@@ -82,7 +82,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
       "items": 31,
-      "eligible_items": 10,
+      "eligible_items": 11,
       "regions": []
     },
     {
@@ -123,8 +123,8 @@
       "name": "AllAfrica - Niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
       "status": "ok",
-      "items": 7,
-      "eligible_items": 3,
+      "items": 8,
+      "eligible_items": 4,
       "regions": [
         "niger"
       ]
@@ -146,7 +146,7 @@
       "link": "https://lefaso.net/Burkina-Une-production-cerealiere-de-pres-de-6-millions-de-tonnes-enregistree",
       "source": "LeFaso",
       "published_at": "2026-12-17T22:37:00+00:00",
-      "score": 1.11,
+      "score": 1.02,
       "tags": [
         "conflict_intensity"
       ],
@@ -158,13 +158,13 @@
   "quality_gate": {
     "passed": true,
     "reasons": [],
-    "reachable_sources": 10,
+    "reachable_sources": 13,
     "total_sources": 13,
     "covered_regions": [
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 109,
+    "dated_items": 112,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
