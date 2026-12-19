@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-19T18:14:08.331672+00:00",
-  "content_latest_at": "2026-12-19T17:35:21+00:00",
+  "fetched_at": "2026-12-19T21:59:08.670796+00:00",
+  "content_latest_at": "2026-12-19T21:17:44+00:00",
   "window_hours": 72,
-  "score": 3.8,
+  "score": 3.4,
   "risk_level": "LOW",
   "components": {
-    "conflict_intensity": 5.3,
+    "conflict_intensity": 4.7,
     "civilian_risk": 0.0
   },
   "weights": {
@@ -15,7 +15,7 @@
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 83,
+  "items_evaluated": 87,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 83,
-      "eligible_items": 81,
+      "items": 84,
+      "eligible_items": 84,
       "regions": [
         "burkina_faso"
       ]
@@ -146,7 +146,7 @@
       "link": "https://lefaso.net/Burkina-Une-production-cerealiere-de-pres-de-6-millions-de-tonnes-enregistree",
       "source": "LeFaso",
       "published_at": "2026-12-17T22:37:00+00:00",
-      "score": 0.44,
+      "score": 0.39,
       "tags": [
         "conflict_intensity"
       ],
@@ -164,7 +164,7 @@
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 95,
+    "dated_items": 98,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
