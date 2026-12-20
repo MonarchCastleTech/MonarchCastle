@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-20T17:10:07.615825+00:00",
+  "fetched_at": "2026-12-20T21:25:49.962768+00:00",
   "content_latest_at": "2026-12-20T14:03:41+00:00",
   "window_hours": 72,
   "score": 3.4,
@@ -15,7 +15,7 @@
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 68,
+  "items_evaluated": 59,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 66,
-      "eligible_items": 66,
+      "items": 57,
+      "eligible_items": 57,
       "regions": [
         "burkina_faso"
       ]
@@ -81,8 +81,8 @@
       "name": "BBC Africa",
       "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
       "status": "ok",
-      "items": 29,
-      "eligible_items": 7,
+      "items": 30,
+      "eligible_items": 8,
       "regions": []
     },
     {
@@ -164,7 +164,7 @@
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 76,
+    "dated_items": 68,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
