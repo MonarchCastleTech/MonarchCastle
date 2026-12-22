@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "methodology_version": "2.0",
-  "fetched_at": "2026-12-22T08:42:59.176945+00:00",
-  "content_latest_at": "2026-12-22T08:25:00+00:00",
+  "fetched_at": "2026-12-22T16:37:31.192050+00:00",
+  "content_latest_at": "2026-12-22T15:58:21+00:00",
   "window_hours": 72,
-  "score": 5.7,
+  "score": 4.2,
   "risk_level": "LOW",
   "components": {
     "conflict_intensity": 0.0,
-    "civilian_risk": 20.1
+    "civilian_risk": 14.8
   },
   "weights": {
     "conflict_intensity": 0.7143,
     "civilian_risk": 0.2857
   },
   "items_count": 1,
-  "items_evaluated": 70,
+  "items_evaluated": 75,
   "sources": [
     {
       "name": "ReliefWeb - Mali",
@@ -61,8 +61,8 @@
       "name": "LeFaso",
       "url": "https://lefaso.net/spip.php?page=backend",
       "status": "ok",
-      "items": 67,
-      "eligible_items": 67,
+      "items": 70,
+      "eligible_items": 70,
       "regions": [
         "burkina_faso"
       ]
@@ -70,8 +70,8 @@
     {
       "name": "ActuNiger",
       "url": "https://www.actuniger.com/feed/",
-      "status": "unreachable",
-      "items": 0,
+      "status": "ok",
+      "items": 2,
       "eligible_items": 0,
       "regions": [
         "niger"
@@ -106,7 +106,7 @@
       "url": "https://www.france24.com/en/africa/rss",
       "status": "ok",
       "items": 30,
-      "eligible_items": 5,
+      "eligible_items": 7,
       "regions": []
     },
     {
@@ -123,8 +123,8 @@
       "name": "AllAfrica - Niger",
       "url": "https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf",
       "status": "ok",
-      "items": 9,
-      "eligible_items": 2,
+      "items": 10,
+      "eligible_items": 3,
       "regions": [
         "niger"
       ]
@@ -145,8 +145,8 @@
       "title": "D\u00e9bout pionniers : Au camp Faso M\u00eabo, Abdoul Jacine Sissao d\u00e9couvre de nouvelles habitudes et valeurs",
       "link": "https://lefaso.net/Debout-pionniers-Au-camp-Faso-Mebo-Abdoul-Jacine-Sissao-decouvre-de-nouvelles",
       "source": "LeFaso",
-      "published_at": "2026-12-22T08:25:00+00:00",
-      "score": 1.43,
+      "published_at": "2026-12-21T21:30:00+00:00",
+      "score": 1.06,
       "tags": [
         "civilian_risk"
       ],
@@ -158,13 +158,13 @@
   "quality_gate": {
     "passed": true,
     "reasons": [],
-    "reachable_sources": 12,
+    "reachable_sources": 13,
     "total_sources": 13,
     "covered_regions": [
       "burkina_faso",
       "niger"
     ],
-    "dated_items": 85,
+    "dated_items": 91,
     "criteria": {
       "minimum_reachable_sources": 4,
       "minimum_target_countries": 2,
